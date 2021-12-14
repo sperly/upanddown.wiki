@@ -1,1 +1,1 @@
-Welcome to the upanddown wiki!
+Welcome to the Up 'N Down development wiki!
