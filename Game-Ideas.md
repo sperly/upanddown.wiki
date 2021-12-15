@@ -19,6 +19,12 @@ rotate the world/gravity to be able to continue the game in any direction.
 * Moon morons, large, hurts a lot, stupid - easy to trick not to follow you.
 
 ## Upgrades:
-* Reinforcements - health, stamina, weapon damage, damage resistance
-* Mech suit - gives size and strength, makes it possible to toss foes.
+* Reinforcements - health, stamina, weapon damage, damage resistance, speed 
+* Mech suit - gives size and strength, makes it possible to toss foes. It will slow you down a bit.
 * Mag-boots - makes it possible to walk on walls and ceilings, slows speed.
+* Sonic lock picks - lets you open a door
+
+## Rooms/locations and stuff
+* Spikes - gives damage on collision
+* ( Poison Spikes - Makes you take damage over time )
+* Platforms that moves - is ridable
